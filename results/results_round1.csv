@@ -1,0 +1,273 @@
+module,experiment,algorithm,instance,size,size2,time_s,time_iqr_s,ops,mem_bytes,status,note
+A,"A1 load, pooled crates, W = 30%",KnapsackDP,pool-100,100,286,0.001976000,0.000033800,27746,48112,OK,result=OK value=3271
+A,"A1 load, pooled crates, W = 30%",GreedyRatio,pool-100,100,286,0.000204600,0.000043500,100,10560,OK,result=OK value=3271
+A,"A1 load, pooled crates, W = 30%",KnapsackDP,pool-200,200,597,0.009154500,0.000117700,117610,158368,OK,result=OK value=6533
+A,"A1 load, pooled crates, W = 30%",GreedyRatio,pool-200,200,597,0.000398800,0.000001400,200,10560,OK,result=OK value=6513
+A,"A1 load, pooled crates, W = 30%",KnapsackDP,pool-400,400,1216,0.038409300,0.000285000,482745,564092,OK,result=OK value=12981
+A,"A1 load, pooled crates, W = 30%",GreedyRatio,pool-400,400,1216,0.000957300,0.000142000,400,41280,OK,result=OK value=12981
+A,"A1 load, pooled crates, W = 30%",KnapsackDP,pool-800,800,2362,0.155047600,0.001624500,1882524,2042060,OK,result=OK value=27039
+A,"A1 load, pooled crates, W = 30%",GreedyRatio,pool-800,800,2362,0.002029500,0.000025600,800,41280,OK,result=OK value=27014
+A,"A1 load, pooled crates, W = 30%",KnapsackDP,pool-1600,1600,4716,0.629123800,0.006083900,7531477,7849276,OK,result=OK value=55369
+A,"A1 load, pooled crates, W = 30%",GreedyRatio,pool-1600,1600,4716,0.004415100,0.000078400,1600,164160,OK,result=OK value=55359
+A,"A2 sort by serial, dock-order trap 39-46",MergeSort,39-46[:110],110,0,0.000116400,0.000023500,1167,2872,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",QuickFirstPivot,39-46[:110],110,0,0.000843700,0.000011900,5995,8240,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",MergeSort,39-46[:220],220,0,0.000234500,0.000002000,2664,5368,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",QuickFirstPivot,39-46[:220],220,0,0.003321300,0.000012900,24090,16112,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",MergeSort,39-46[:441],441,0,0.000527700,0.000031000,6005,10428,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",QuickFirstPivot,39-46[:441],441,0,0.013754700,0.000211100,97020,43824,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",MergeSort,39-46[:882],882,0,0.001207700,0.000004300,13333,20564,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",QuickFirstPivot,39-46[:882],882,0,0.055003400,0.000853300,388521,104392,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",MergeSort,39-46[:1765],1765,0,0.002463200,0.000003400,29327,40636,OK,result=OK
+A,"A2 sort by serial, dock-order trap 39-46",QuickFirstPivot,39-46[:1765],1765,0,0.219240800,0.002262200,1556730,223952,OK,result=OK
+A,"A3 sort by ratio, pooled crates",MergeSort,pool-500,500,0,0.001008100,0.000035400,8344,8604,OK,result=OK
+A,"A3 sort by ratio, pooled crates",QuickFirstPivot,pool-500,500,0,0.001018400,0.000013200,9035,5632,OK,result=OK
+A,"A3 sort by ratio, pooled crates",MergeSort,pool-1000,1000,0,0.002202900,0.000034500,18689,16716,OK,result=OK
+A,"A3 sort by ratio, pooled crates",QuickFirstPivot,pool-1000,1000,0,0.002435900,0.000058600,20083,10392,OK,result=OK
+A,"A3 sort by ratio, pooled crates",MergeSort,pool-2000,2000,0,0.004864800,0.000129800,41378,33004,OK,result=OK
+A,"A3 sort by ratio, pooled crates",QuickFirstPivot,pool-2000,2000,0,0.005402600,0.000103600,45738,18736,OK,result=OK
+A,"A3 sort by ratio, pooled crates",MergeSort,pool-4000,4000,0,0.010771900,0.000386900,90844,64924,OK,result=OK
+A,"A3 sort by ratio, pooled crates",QuickFirstPivot,pool-4000,4000,0,0.012153900,0.000238300,113564,34360,OK,result=OK
+A,"A3 sort by ratio, pooled crates",MergeSort,pool-8000,8000,0,0.021727900,0.000238600,190618,141772,OK,result=OK
+A,"A3 sort by ratio, pooled crates",QuickFirstPivot,pool-8000,8000,0,0.032838000,0.000258200,301154,67992,OK,result=OK
+B,"B1 route, synthetic network E = 2V",DijkstraHeap,syn-500,500,1000,0.000861900,0.000009700,2862,31948,OK,result=OK value=99
+B,"B1 route, synthetic network E = 2V",BellmanFord,syn-500,500,1000,0.001789400,0.000078700,16008,12340,OK,result=OK value=99
+B,"B1 route, synthetic network E = 2V",BFSFewestRoads,syn-500,500,1000,0.000273100,0.000031300,3500,13688,OK,result=OK value=126
+B,"B1 route, synthetic network E = 2V",DijkstraHeap,syn-1000,1000,2000,0.003581200,0.000120200,9420,59848,OK,result=OK value=160
+B,"B1 route, synthetic network E = 2V",BellmanFord,syn-1000,1000,2000,0.003085900,0.000049600,28007,27452,OK,result=OK value=160
+B,"B1 route, synthetic network E = 2V",BFSFewestRoads,syn-1000,1000,2000,0.000498400,0.000003800,7000,26328,OK,result=OK value=160
+B,"B1 route, synthetic network E = 2V",DijkstraHeap,syn-2000,2000,4000,0.004039200,0.000609400,11415,122740,OK,result=OK value=128
+B,"B1 route, synthetic network E = 2V",BellmanFord,syn-2000,2000,4000,0.007624800,0.000178500,64008,60644,OK,result=OK value=128
+B,"B1 route, synthetic network E = 2V",BFSFewestRoads,syn-2000,2000,4000,0.000964400,0.000267800,14000,49656,OK,result=OK value=128
+B,"B1 route, synthetic network E = 2V",DijkstraHeap,syn-4000,4000,8000,0.014580200,0.000090000,33963,233208,OK,result=OK value=168
+B,"B1 route, synthetic network E = 2V",BellmanFord,syn-4000,4000,8000,0.021482600,0.001528200,160010,141028,OK,result=OK value=168
+B,"B1 route, synthetic network E = 2V",BFSFewestRoads,syn-4000,4000,8000,0.002068000,0.000030400,28000,98536,OK,result=OK value=252
+B,"B1 route, synthetic network E = 2V",DijkstraHeap,syn-8000,8000,16000,0.037638800,0.000760900,71258,474240,OK,result=OK value=167
+B,"B1 route, synthetic network E = 2V",BellmanFord,syn-8000,8000,16000,0.040830600,0.003353900,288009,306628,OK,result=OK value=167
+B,"B1 route, synthetic network E = 2V",BFSFewestRoads,syn-8000,8000,16000,0.005236100,0.000728900,56000,196712,OK,result=OK value=227
+B,"B1 route, synthetic network E = 2V",DijkstraHeap,syn-16000,16000,32000,0.068564800,0.000792200,126057,936208,OK,result=OK value=157
+B,"B1 route, synthetic network E = 2V",BellmanFord,syn-16000,16000,32000,0.127017600,0.015019500,576009,575364,OK,result=OK value=157
+B,"B1 route, synthetic network E = 2V",BFSFewestRoads,syn-16000,16000,32000,0.014552000,0.001554300,112000,394120,OK,result=OK value=189
+B,"B2 route to target_0, dataset cases",DijkstraHeap,39-40:target_0,816,857,0.000706400,0.000047800,3375,42492,OK,result=OK value=4183
+B,"B2 route to target_0, dataset cases",BellmanFord,39-40:target_0,816,857,0.029424900,0.000479600,185993,55660,OK,result=OK value=4183
+B,"B2 route to target_0, dataset cases",BFSFewestRoads,39-40:target_0,816,857,0.000413400,0.000061200,4162,34632,OK,result=OK value=4204
+B,"B2 route to target_0, dataset cases",DijkstraHeap,39-43:target_0,839,981,0.001205100,0.000049900,3462,29852,OK,result=OK value=108
+B,"B2 route to target_0, dataset cases",BellmanFord,39-43:target_0,839,981,0.001634700,0.000078100,11772,24316,OK,result=OK value=108
+B,"B2 route to target_0, dataset cases",BFSFewestRoads,39-43:target_0,839,981,0.000337800,0.000012300,4479,21848,OK,result=OK value=108
+B,"B2 route to target_0, dataset cases",DijkstraHeap,39-48:target_0,1691,2076,0.000090700,0.000002900,26,42252,OK,result=OK value=8
+B,"B2 route to target_0, dataset cases",BellmanFord,39-48:target_0,1691,2076,0.096496800,0.001304500,641342,106148,OK,result=OK value=8
+B,"B2 route to target_0, dataset cases",BFSFewestRoads,39-48:target_0,1691,2076,0.000685300,0.000085800,9225,72696,OK,result=OK value=118
+B,"B2 route to target_0, dataset cases",DijkstraHeap,39-49:target_0,549,582,0.000867300,0.000012800,2702,19004,OK,result=OK value=172
+B,"B2 route to target_0, dataset cases",BellmanFord,39-49:target_0,549,582,0.000866000,0.000022200,6034,14884,OK,result=OK value=172
+B,"B2 route to target_0, dataset cases",BFSFewestRoads,39-49:target_0,549,582,0.000212400,0.000017900,2811,15064,OK,result=OK value=181
+C,"C1 windows, pooled",WeightedDP,pool-1000,1000,0,0.003341900,0.000209500,9594,47220,OK,result=OK value=2108
+C,"C1 windows, pooled",EarliestFinish,pool-1000,1000,0,0.002249700,0.000047700,1000,41280,OK,result=OK value=61
+C,"C1 windows, pooled",GreedyValue,pool-1000,1000,0,0.002684700,0.000059000,2097,41280,OK,result=OK value=577
+C,"C1 windows, pooled",WeightedDP,pool-2000,2000,0,0.007176900,0.000076100,21124,164160,OK,result=OK value=4366
+C,"C1 windows, pooled",EarliestFinish,pool-2000,2000,0,0.004807500,0.000105000,2000,164160,OK,result=OK value=120
+C,"C1 windows, pooled",GreedyValue,pool-2000,2000,0,0.005909500,0.000315900,6574,164160,OK,result=OK value=1015
+C,"C1 windows, pooled",WeightedDP,pool-4000,4000,0,0.016310100,0.004617600,46260,224372,OK,result=OK value=7725
+C,"C1 windows, pooled",EarliestFinish,pool-4000,4000,0,0.010357800,0.000193000,4000,164160,OK,result=OK value=211
+C,"C1 windows, pooled",GreedyValue,pool-4000,4000,0,0.013183000,0.000513200,23960,164160,OK,result=OK value=2185
+C,"C1 windows, pooled",WeightedDP,pool-8000,8000,0,0.034111700,0.000213200,100549,655680,OK,result=OK value=15200
+C,"C1 windows, pooled",EarliestFinish,pool-8000,8000,0,0.022155100,0.000411000,8000,655680,OK,result=OK value=376
+C,"C1 windows, pooled",GreedyValue,pool-8000,8000,0,0.033380900,0.004077800,112178,655680,OK,result=OK value=5425
+C,"C1 windows, pooled",WeightedDP,pool-16000,16000,0,0.074903200,0.001033600,217014,946708,OK,result=OK value=41083
+C,"C1 windows, pooled",EarliestFinish,pool-16000,16000,0,0.047322800,0.004293400,16000,655680,OK,result=OK value=1027
+C,"C1 windows, pooled",GreedyValue,pool-16000,16000,0,0.097468200,0.001031100,598342,655680,OK,result=OK value=18648
+C,"C2 windows, exhaustive search",WeightedDP,pool-100,100,0,0.000231100,0.000000800,628,10560,OK,result=OK value=718
+C,"C2 windows, exhaustive search",ExhaustiveWindows,pool-100,100,0,,,,,DNF,run exceeded 300 s
+C,"C2 windows, exhaustive search",WeightedDP,pool-140,140,0,0.000392000,0.000107400,947,10560,OK,result=OK value=873
+C,"C2 windows, exhaustive search",WeightedDP,pool-200,200,0,0.000510100,0.000050600,1469,10560,OK,result=OK value=1022
+C,"C2 windows, exhaustive search",WeightedDP,pool-280,280,0,0.000786100,0.000040900,2170,10560,OK,result=OK value=1199
+C,"C2 windows, exhaustive search",WeightedDP,pool-400,400,0,0.001199200,0.000129300,3318,41280,OK,result=OK value=1382
+C,"C2 windows, exhaustive search",WeightedDP,pool-560,560,0,0.001779400,0.000078300,4886,41280,OK,result=OK value=1605
+C,"C2 windows, exhaustive search",WeightedDP,pool-800,800,0,0.002682800,0.000132000,7397,41280,OK,result=OK value=1887
+D,"D1 alarms, pooled",BucketQueue,pool-1000,1000,0,0.000641800,0.000074100,2607,99080,OK,result=OK value=1000
+D,"D1 alarms, pooled",BinaryHeap,pool-1000,1000,0,0.002878700,0.000140300,27736,113472,OK,result=OK value=1000
+D,"D1 alarms, pooled",UnsortedScan,pool-1000,1000,0,0.012419800,0.000130000,185260,113224,OK,result=OK value=1000
+D,"D1 alarms, pooled",BucketQueue,pool-2000,2000,0,0.001263100,0.000057400,5216,203400,OK,result=OK value=2000
+D,"D1 alarms, pooled",BinaryHeap,pool-2000,2000,0,0.007251700,0.000203000,63806,229664,OK,result=OK value=2000
+D,"D1 alarms, pooled",UnsortedScan,pool-2000,2000,0,0.054500200,0.000212900,728755,229416,OK,result=OK value=2000
+D,"D1 alarms, pooled",BucketQueue,pool-4000,4000,0,0.002786000,0.000162700,10279,413384,OK,result=OK value=4000
+D,"D1 alarms, pooled",BinaryHeap,pool-4000,4000,0,0.015697500,0.000292100,143892,469120,OK,result=OK value=4000
+D,"D1 alarms, pooled",UnsortedScan,pool-4000,4000,0,0.205408200,0.004584100,2839375,468872,OK,result=OK value=4000
+D,"D1 alarms, pooled",BucketQueue,pool-8000,8000,0,0.005596300,0.000349800,20159,833512,OK,result=OK value=8000
+D,"D1 alarms, pooled",BinaryHeap,pool-8000,8000,0,0.036340400,0.003277300,318054,892352,OK,result=OK value=8000
+D,"D1 alarms, pooled",UnsortedScan,pool-8000,8000,0,0.808753800,0.019128300,11613936,892104,OK,result=OK value=8000
+D,"D1 alarms, pooled",BucketQueue,pool-16000,16000,0,0.010892400,0.000433100,38622,1675336,OK,result=OK value=16000
+D,"D1 alarms, pooled",BinaryHeap,pool-16000,16000,0,0.069668800,0.000441400,677994,1665760,OK,result=OK value=16000
+D,"D1 alarms, pooled",UnsortedScan,pool-16000,16000,0,4.026575800,0.120030100,48708724,1665512,OK,result=OK value=16000
+E,"E1 phrase search m = 12, pooled log",KMP,pool-20000,20000,12,0.001816800,0.000170900,20600,1148,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",NaiveSearch,pool-20000,20000,12,0.001858900,0.000025400,20588,980,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",KMP,pool-40000,40000,12,0.003649800,0.000116200,42356,1148,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",NaiveSearch,pool-40000,40000,12,0.003904500,0.000053900,42343,980,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",KMP,pool-80000,80000,12,0.008091200,0.000100800,85633,1148,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",NaiveSearch,pool-80000,80000,12,0.007956900,0.000176600,85828,980,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",KMP,pool-160000,160000,12,0.014415600,0.000204400,170129,1148,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",NaiveSearch,pool-160000,160000,12,0.015641200,0.000071600,170577,980,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",KMP,pool-320000,320000,12,0.030036300,0.000443200,378214,1148,OK,result=OK value=0
+E,"E1 phrase search m = 12, pooled log",NaiveSearch,pool-320000,320000,12,0.065104500,0.000486200,777198,980,OK,result=OK value=0
+E,"E2 phrase search, near-miss trap 39-49",KMP,39-49:m=2,2,58972,0.008407800,0.000085500,113720,1132,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",NaiveSearch,39-49:m=2,2,58972,0.009235400,0.000143700,113720,1044,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",KMP,39-49:m=4,4,58972,0.008309700,0.000046400,113718,1148,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",NaiveSearch,39-49:m=4,4,58972,0.017792700,0.000327200,223213,1044,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",KMP,39-49:m=8,8,58972,0.008339800,0.000290000,113714,1180,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",NaiveSearch,39-49:m=8,8,58972,0.040460300,0.000257500,442187,1044,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",KMP,39-49:m=12,12,58972,0.008216700,0.000456700,113710,1212,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",NaiveSearch,39-49:m=12,12,58972,0.048124100,0.000216300,661145,1044,OK,result=OK value=1
+E,"E2 phrase search, near-miss trap 39-49",KMP,39-49:m=20,20,58972,0.008269500,0.000153900,113721,1212,OK,result=OK value=0
+E,"E2 phrase search, near-miss trap 39-49",NaiveSearch,39-49:m=20,20,58972,0.080463600,0.000850700,1099013,980,OK,result=OK value=0
+E,"E2 phrase search, near-miss trap 39-49",KMP,39-49:m=40,40,58972,0.008454600,0.000164200,113721,1372,OK,result=OK value=0
+E,"E2 phrase search, near-miss trap 39-49",NaiveSearch,39-49:m=40,40,58972,0.158997300,0.003982800,2193403,980,OK,result=OK value=0
+E,E3 report comparison,WagnerFischer,39-41:100,100,100,0.001151400,0.000095900,10000,90456,OK,result=OK value=18
+E,E3 report comparison,PositionalEdit,39-41:100,100,100,0.000009900,0.000000900,100,5904,OK,result=OK value=68
+E,E3 report comparison,WagnerFischer,39-41:200,200,200,0.004578700,0.000042700,40000,340056,OK,result=OK value=38
+E,E3 report comparison,PositionalEdit,39-41:200,200,200,0.000018500,0.000001900,200,12880,OK,result=OK value=165
+E,E3 report comparison,WagnerFischer,39-41:400,400,400,0.019928400,0.000337100,160000,2046576,OK,result=OK value=81
+E,E3 report comparison,PositionalEdit,39-41:400,400,400,0.000032000,0.000003900,400,30536,OK,result=OK value=351
+E,E3 report comparison,WagnerFischer,39-41:800,800,800,0.088226100,0.001669200,640000,16282896,OK,result=OK value=167
+E,E3 report comparison,PositionalEdit,39-41:800,800,800,0.000057600,0.000000300,800,69608,OK,result=OK value=724
+E,E3 report comparison,WagnerFischer,39-41:1600,1600,1600,0.378509600,0.007526500,2560000,88347312,OK,result=OK value=337
+E,E3 report comparison,PositionalEdit,39-41:1600,1600,1600,0.000118500,0.000002200,1600,147720,OK,result=OK value=1469
+E,"E4 compact code, pooled log",Huffman,pool-20000,20000,38,0.001450100,0.000024100,1017,10758,OK,result=OK value=94417
+E,"E4 compact code, pooled log",FixedCode,pool-20000,20000,38,0.000202600,0.000008700,20000,3886,OK,result=OK value=120000
+E,"E4 compact code, pooled log",Huffman,pool-40000,40000,38,0.002781500,0.000011900,1022,10912,OK,result=OK value=186488
+E,"E4 compact code, pooled log",FixedCode,pool-40000,40000,38,0.000322500,0.000004800,40000,3886,OK,result=OK value=240000
+E,"E4 compact code, pooled log",Huffman,pool-80000,80000,38,0.005709300,0.000222800,1009,10917,OK,result=OK value=368162
+E,"E4 compact code, pooled log",FixedCode,pool-80000,80000,38,0.000659000,0.000004700,80000,3886,OK,result=OK value=480000
+E,"E4 compact code, pooled log",Huffman,pool-160000,160000,38,0.010917700,0.000381200,1021,11031,OK,result=OK value=767094
+E,"E4 compact code, pooled log",FixedCode,pool-160000,160000,38,0.001341000,0.000032500,160000,3886,OK,result=OK value=960000
+E,"E4 compact code, pooled log",Huffman,pool-320000,320000,38,0.021523000,0.000252100,1017,11044,OK,result=OK value=1458018
+E,"E4 compact code, pooled log",FixedCode,pool-320000,320000,38,0.002470700,0.000003000,320000,3886,OK,result=OK value=1920000
+F,"F1 cable, synthetic network E = 2V",KruskalDSU,syn-500,500,1000,0.001047900,0.000001500,4853,223000,OK,result=OK value=14613
+F,"F1 cable, synthetic network E = 2V",PrimHeap,syn-500,500,1000,0.003493300,0.000137300,21623,234128,OK,result=OK value=14613
+F,"F1 cable, synthetic network E = 2V",KruskalDSU,syn-1000,1000,2000,0.002148800,0.000179500,9737,449720,OK,result=OK value=28681
+F,"F1 cable, synthetic network E = 2V",PrimHeap,syn-1000,1000,2000,0.007538200,0.000425700,47815,472864,OK,result=OK value=28681
+F,"F1 cable, synthetic network E = 2V",KruskalDSU,syn-2000,2000,4000,0.004358900,0.000027800,19566,902808,OK,result=OK value=60844
+F,"F1 cable, synthetic network E = 2V",PrimHeap,syn-2000,2000,4000,0.016313500,0.000185700,104114,932672,OK,result=OK value=60844
+F,"F1 cable, synthetic network E = 2V",KruskalDSU,syn-4000,4000,8000,0.009360500,0.000432200,39142,1811736,OK,result=OK value=116006
+F,"F1 cable, synthetic network E = 2V",PrimHeap,syn-4000,4000,8000,0.036695700,0.000442100,227665,1861260,OK,result=OK value=116006
+F,"F1 cable, synthetic network E = 2V",KruskalDSU,syn-8000,8000,16000,0.020661000,0.000912800,78458,3630360,OK,result=OK value=231740
+F,"F1 cable, synthetic network E = 2V",PrimHeap,syn-8000,8000,16000,0.082834300,0.001090000,492543,3709036,OK,result=OK value=231740
+F,"F1 cable, synthetic network E = 2V",KruskalDSU,syn-16000,16000,32000,0.052815200,0.001033700,156909,7272888,OK,result=OK value=465102
+F,"F1 cable, synthetic network E = 2V",PrimHeap,syn-16000,16000,32000,0.186249100,0.002404600,1058278,7420588,OK,result=OK value=465102
+G,"G1 chain order, pooled dimensions",ChainDP,pool-25,25,0,0.000337800,0.000032800,2600,27168,OK,result=OK value=248796
+G,"G1 chain order, pooled dimensions",LargestDimFirst,pool-25,25,0,0.000042700,0.000002000,24,3728,OK,result=OK value=1316357
+G,"G1 chain order, pooled dimensions",ChainDP,pool-50,50,0,0.002212400,0.000176200,20825,93520,OK,result=OK value=459032
+G,"G1 chain order, pooled dimensions",LargestDimFirst,pool-50,50,0,0.000085700,0.000009200,49,6208,OK,result=OK value=2166169
+G,"G1 chain order, pooled dimensions",ChainDP,pool-100,100,0,0.016580700,0.000338000,166650,347904,OK,result=OK value=518632
+G,"G1 chain order, pooled dimensions",LargestDimFirst,pool-100,100,0,0.000188200,0.000013000,99,11080,OK,result=OK value=5480128
+G,"G1 chain order, pooled dimensions",ChainDP,pool-200,200,0,0.130836000,0.002722300,1333300,1330440,OK,result=OK value=1076792
+G,"G1 chain order, pooled dimensions",LargestDimFirst,pool-200,200,0,0.000414000,0.000022100,199,20624,OK,result=OK value=12362331
+G,"G1 chain order, pooled dimensions",ChainDP,pool-400,400,0,1.170467900,0.054103800,10666600,5795256,OK,result=OK value=2233056
+G,"G1 chain order, pooled dimensions",LargestDimFirst,pool-400,400,0,0.000917000,0.000019100,399,53508,OK,result=OK value=27484275
+G,"G2 drum cutting, pooled prices",DrumDP,pool-125,125,0,0.000450900,0.000004400,7875,4072,OK,result=OK value=125
+G,"G2 drum cutting, pooled prices",BestPerUnit,pool-125,125,0,0.000219800,0.000002800,125,3912,OK,result=OK value=125
+G,"G2 drum cutting, pooled prices",DrumDP,pool-250,250,0,0.001737600,0.000064900,31375,7192,OK,result=OK value=250
+G,"G2 drum cutting, pooled prices",BestPerUnit,pool-250,250,0,0.000481800,0.000025500,250,7104,OK,result=OK value=250
+G,"G2 drum cutting, pooled prices",DrumDP,pool-500,500,0,0.007345600,0.000076800,125250,21076,OK,result=OK value=500
+G,"G2 drum cutting, pooled prices",BestPerUnit,pool-500,500,0,0.001134300,0.000028900,500,21432,OK,result=OK value=500
+G,"G2 drum cutting, pooled prices",DrumDP,pool-1000,1000,0,0.032837200,0.000989400,500500,49716,OK,result=OK value=1000
+G,"G2 drum cutting, pooled prices",BestPerUnit,pool-1000,1000,0,0.002412600,0.000090600,1000,52376,OK,result=OK value=1000
+G,"G2 drum cutting, pooled prices",DrumDP,pool-2000,2000,0,0.137518800,0.003019400,2001000,105076,OK,result=OK value=2000
+G,"G2 drum cutting, pooled prices",BestPerUnit,pool-2000,2000,0,0.005600700,0.000334200,2000,108792,OK,result=OK value=2000
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-10@4.2,10,42,0.000131100,0.000014300,13,14608,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",BruteForceSAT,syn-10@4.2,10,42,0.000411600,0.000003100,2265,1144,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-13@4.2,13,55,0.000172800,0.000004200,19,18168,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",BruteForceSAT,syn-13@4.2,13,55,0.000502300,0.000010200,2961,1144,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-17@4.2,17,71,0.000271400,0.000004600,41,22304,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",BruteForceSAT,syn-17@4.2,17,71,0.003602500,0.000036300,20013,1208,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-22@4.2,22,92,0.000293300,0.000005600,44,27312,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",BruteForceSAT,syn-22@4.2,22,92,1.087245900,0.338625000,4709020,1208,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-28@4.2,28,118,0.000280400,0.000005200,28,30960,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",BruteForceSAT,syn-28@4.2,28,118,33.162885000,,137010417,,OK,result=OK value=True; single timed run (warm-up over 20 s)
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-36@4.2,36,151,0.000385800,0.000002400,56,38312,OK,result=OK value=True
+H,"H1 safety rules, planted, 4.2 per switch",BruteForceSAT,syn-36@4.2,36,151,,,,,DNF,run exceeded 300 s
+H,"H1 safety rules, planted, 4.2 per switch",CDCL,syn-50@4.2,50,210,0.000572100,0.000017800,80,49400,OK,result=OK value=True
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-10@6,10,60,0.000223400,0.000015800,35,18224,OK,result=INFEASIBLE
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-14@6,14,84,0.000308900,0.000016500,49,23776,OK,result=INFEASIBLE
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-20@6,20,120,0.000362900,0.000016700,47,30344,OK,result=INFEASIBLE
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-28@6,28,168,0.000713700,0.000029300,138,38944,OK,result=INFEASIBLE
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-40@6,40,240,0.001116500,0.000005000,264,52192,OK,result=INFEASIBLE
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-56@6,56,336,0.001811500,0.000057900,437,70952,OK,result=INFEASIBLE
+H,"H2 safety rules, unplanted, 6 per switch",CDCL,syn-unsat-80@6,80,480,0.005283400,0.000147600,1657,102416,OK,result=INFEASIBLE
+H,H3 rations without a solution,MeetInMiddle,nosol-12,12,4991,0.000062500,0.000015800,127,7344,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-12,12,4991,0.000052500,0.000001200,444,51121,OK,result=INFEASIBLE
+H,H3 rations without a solution,BruteForceSubsets,nosol-12,12,4991,0.000833000,0.000013000,4096,840,OK,result=INFEASIBLE
+H,H3 rations without a solution,MeetInMiddle,nosol-15,15,5553,0.000170000,0.000004700,382,21320,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-15,15,5553,0.000173700,0.000015500,1429,91859,OK,result=INFEASIBLE
+H,H3 rations without a solution,BruteForceSubsets,nosol-15,15,5553,0.006507500,0.000138600,32768,840,OK,result=INFEASIBLE
+H,H3 rations without a solution,MeetInMiddle,nosol-18,18,6797,0.000430100,0.000005400,1020,70672,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-18,18,6797,0.000595000,0.000010800,6209,163471,OK,result=INFEASIBLE
+H,H3 rations without a solution,BruteForceSubsets,nosol-18,18,6797,0.051610400,0.000490900,262144,840,OK,result=INFEASIBLE
+H,H3 rations without a solution,MeetInMiddle,nosol-22,22,8749,0.001831000,0.000034700,4095,336796,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-22,22,8749,0.001767100,0.000037000,22178,227575,OK,result=INFEASIBLE
+H,H3 rations without a solution,BruteForceSubsets,nosol-22,22,8749,0.855432800,0.065365300,4194304,840,OK,result=INFEASIBLE
+H,H3 rations without a solution,MeetInMiddle,nosol-26,26,10011,0.007018800,0.000223300,16382,1367596,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-26,26,10011,0.003275900,0.000088800,42863,267533,OK,result=INFEASIBLE
+H,H3 rations without a solution,BruteForceSubsets,nosol-26,26,10011,14.319890700,0.418006500,67108864,,OK,result=INFEASIBLE
+H,H3 rations without a solution,MeetInMiddle,nosol-32,32,12031,0.065280100,0.001453800,131071,11177284,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-32,32,12031,0.006363600,0.000177400,83979,336049,OK,result=INFEASIBLE
+H,H3 rations without a solution,BruteForceSubsets,nosol-32,32,12031,,,,,DNF,run exceeded 300 s
+H,H3 rations without a solution,MeetInMiddle,nosol-40,40,14709,1.332404600,0.099012600,2097134,177373284,OK,result=INFEASIBLE
+H,H3 rations without a solution,SumTable,nosol-40,40,14709,0.012716700,0.002454000,155360,414903,OK,result=INFEASIBLE
+H,H4 exact tour,HeldKarp,39-40[:6],6,0,0.000102600,0.000007700,160,10712,OK,result=OK value=1466
+H,H4 exact tour,BruteForceTour,39-40[:6],6,0,0.000134800,0.000005100,120,3096,OK,result=OK value=1466
+H,H4 exact tour,HeldKarp,39-40[:7],7,0,0.000299700,0.000015900,480,20688,OK,result=OK value=1468
+H,H4 exact tour,BruteForceTour,39-40[:7],7,0,0.000729900,0.000019900,720,3384,OK,result=OK value=1468
+H,H4 exact tour,HeldKarp,39-40[:8],8,0,0.000588800,0.000016300,1344,42024,OK,result=OK value=1468
+H,H4 exact tour,BruteForceTour,39-40[:8],8,0,0.004948600,0.000097600,5040,3720,OK,result=OK value=1468
+H,H4 exact tour,HeldKarp,39-40[:9],9,0,0.001478500,0.000345200,3584,88768,OK,result=OK value=1750
+H,H4 exact tour,BruteForceTour,39-40[:9],9,0,0.044021400,0.005116500,40320,4936,OK,result=OK value=1750
+H,H4 exact tour,HeldKarp,39-40[:10],10,0,0.003566200,0.000280400,9216,186392,OK,result=OK value=1978
+H,H4 exact tour,BruteForceTour,39-40[:10],10,0,0.364087500,0.011107900,362880,5592,OK,result=OK value=1978
+H,H4 exact tour,HeldKarp,39-40[:11],11,0,0.008347100,0.000516200,23040,394832,OK,result=OK value=1978
+H,H4 exact tour,BruteForceTour,39-40[:11],11,0,4.020789100,0.026099100,3628800,6168,OK,result=OK value=1978
+H,H4 exact tour,HeldKarp,39-40[:12],12,0,0.020337000,0.001406500,56320,837032,OK,result=OK value=1988
+H,H4 exact tour,BruteForceTour,39-40[:12],12,0,43.524840300,,39916800,,OK,result=OK value=1988; single timed run (warm-up over 20 s)
+H,H4 exact tour,HeldKarp,39-40[:14],14,0,0.117489300,0.012547000,319488,3730136,OK,result=OK value=2578
+H,H4 exact tour,BruteForceTour,39-40[:14],14,0,,,,,DNF,run exceeded 300 s
+H,H4 exact tour,HeldKarp,39-40[:16],16,0,0.676167700,0.012206400,1720320,16554312,OK,result=OK value=2580
+H,"H5 heuristic tour, pooled sites",TwoOpt,pool-50,50,0,0.001942000,0.000349200,3551,2196,OK,result=OK value=3056
+H,"H5 heuristic tour, pooled sites",NearestNeighbour,pool-50,50,0,0.000341300,0.000062100,1225,1612,OK,result=OK value=3718
+H,"H5 heuristic tour, pooled sites",TwoOpt,pool-100,100,0,0.008994400,0.000327200,19438,3300,OK,result=OK value=4198
+H,"H5 heuristic tour, pooled sites",NearestNeighbour,pool-100,100,0,0.001262100,0.000083300,4950,2060,OK,result=OK value=5202
+H,"H5 heuristic tour, pooled sites",TwoOpt,pool-200,200,0,0.042933300,0.000204800,98557,5300,OK,result=OK value=5194
+H,"H5 heuristic tour, pooled sites",NearestNeighbour,pool-200,200,0,0.005238900,0.000167400,19900,3160,OK,result=OK value=6440
+H,"H5 heuristic tour, pooled sites",TwoOpt,pool-400,400,0,0.190476300,0.002009400,397145,14000,OK,result=OK value=17440
+H,"H5 heuristic tour, pooled sites",NearestNeighbour,pool-400,400,0,0.021479000,0.002821800,79800,10072,OK,result=OK value=20840
+H,"H5 heuristic tour, pooled sites",TwoOpt,pool-800,800,0,1.253630000,0.020600900,2550692,38272,OK,result=OK value=35082
+H,"H5 heuristic tour, pooled sites",NearestNeighbour,pool-800,800,0,0.087411600,0.000865000,319600,27704,OK,result=OK value=42230
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:20]:k=3,20,3,0.000021400,0.000003500,1,6536,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",BruteForceCover,39-44[:20]:k=3,20,3,0.000641400,0.000026300,2688,4672,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:28]:k=4,28,4,0.000028100,0.000012900,1,8560,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",BruteForceCover,39-44[:28]:k=4,28,4,0.013040100,0.000232300,47896,6464,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:40]:k=9,40,9,0.000050900,0.000005100,1,12640,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",BruteForceCover,39-44[:40]:k=9,40,9,,,,,DNF,run exceeded 300 s
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:56]:k=13,56,13,0.000115900,0.000014400,1,17504,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:80]:k=20,80,20,0.000155800,0.000004300,1,25696,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:112]:k=33,112,33,0.000330300,0.000009200,1,40416,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:160]:k=46,160,46,0.000728000,0.000032300,1,64176,OK,result=INFEASIBLE
+H,"H6 sensor cover, k = minimum - 1",CoverFPT,39-44[:190]:k=52,190,52,0.000830200,0.000021500,1,77664,OK,result=INFEASIBLE
+I,"I1 closest sites, pooled",ClosestDC,pool-250,250,0,0.001075800,0.000083200,8,24488,OK,result=OK value=1
+I,"I1 closest sites, pooled",AllPairs,pool-250,250,0,0.004324300,0.000257400,31125,1048,OK,result=OK value=1
+I,"I1 closest sites, pooled",ClosestDC,pool-500,500,0,0.002971700,0.000759100,9,55056,OK,result=OK value=1
+I,"I1 closest sites, pooled",AllPairs,pool-500,500,0,0.019230500,0.000261800,124750,1140,OK,result=OK value=1
+I,"I1 closest sites, pooled",ClosestDC,pool-1000,1000,0,0.005022100,0.000314700,12,117280,OK,result=OK value=1
+I,"I1 closest sites, pooled",AllPairs,pool-1000,1000,0,0.091420200,0.013516800,499500,1140,OK,result=OK value=1
+I,"I1 closest sites, pooled",ClosestDC,pool-2000,2000,0,0.010949100,0.000587300,18,240256,OK,result=OK value=1
+I,"I1 closest sites, pooled",AllPairs,pool-2000,2000,0,0.329557500,0.004739000,1999000,1140,OK,result=OK value=1
+I,"I1 closest sites, pooled",ClosestDC,4000,,,,,,,FAIL,child process ended unexpectedly
+I,"I1 closest sites, pooled",AllPairs,4000,,,,,,,FAIL,child process ended unexpectedly
+I,"I2 checksum product, d digits each",Karatsuba,serials-400,400,0,0.001328500,0.000077900,4438,38316,OK,result=OK
+I,"I2 checksum product, d digits each",Schoolbook,serials-400,400,0,0.001798600,0.000368100,10000,20021,OK,result=OK
+I,"I2 checksum product, d digits each",Karatsuba,serials-800,800,0,0.004226500,0.000433500,13314,75996,OK,result=OK
+I,"I2 checksum product, d digits each",Schoolbook,serials-800,800,0,0.008177700,0.002875300,40000,39421,OK,result=OK
+I,"I2 checksum product, d digits each",Karatsuba,serials-1600,1600,0,0.012458600,0.001650900,39992,150816,OK,result=OK
+I,"I2 checksum product, d digits each",Schoolbook,serials-1600,1600,0,0.033917300,0.002900800,160000,78061,OK,result=OK
+I,"I2 checksum product, d digits each",Karatsuba,serials-3200,3200,0,0.039743300,0.001071200,119751,300928,OK,result=OK
+I,"I2 checksum product, d digits each",Schoolbook,serials-3200,3200,0,0.145475900,0.013297300,640000,156429,OK,result=OK
+I,"I2 checksum product, d digits each",Karatsuba,serials-6400,6400,0,0.121505900,0.003511300,359203,601844,OK,result=OK
+I,"I2 checksum product, d digits each",Schoolbook,serials-6400,6400,0,0.635738100,0.015290200,2560000,308845,OK,result=OK
+I,"I2 checksum product, d digits each",Karatsuba,serials-12800,12800,0,0.375284500,0.054008600,1077884,1195116,OK,result=OK
+I,"I2 checksum product, d digits each",Schoolbook,serials-12800,12800,0,2.615861200,0.024837500,10240000,618157,OK,result=OK

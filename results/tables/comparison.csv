@@ -1,0 +1,30 @@
+experiment,primary,other,largest_common_instance,primary_time_s,other_time_s,time_ratio,ops_ratio,primary_mem_bytes,other_mem_bytes,primary_value,other_value,crossover_size
+H1,CDCL,BruteForceSAT,syn-28@4.2,0.000280,33.162885,118269.92,4893229.18,30960,,True,True,none in range
+H3,MeetInMiddle,SumTable,nosol-40,1.332405,0.012717,0.01,0.07,177373284,414903,,,between 12 and 15
+H3,MeetInMiddle,BruteForceSubsets,nosol-26,0.007019,14.319891,2040.22,4096.50,1367596,,,,none in range
+H4,HeldKarp,BruteForceTour,39-40[:12],0.020337,43.524840,2140.18,708.75,837032,,1988,1988,none in range
+H5,TwoOpt,NearestNeighbour,pool-800,1.253630,0.087412,0.07,0.13,38272,27704,35082,42230,none in range
+H6,CoverFPT,BruteForceCover,39-44[:28]:k=4,0.000028,0.013040,464.06,47896.00,8560,6464,,,none in range
+A1,KnapsackDP,GreedyRatio,pool-1600,0.802661,0.005360,0.01,0.00,7849276,164160,55369,55359,none in range
+A2,MergeSort,QuickFirstPivot,39-46[:1765],0.003195,0.304075,95.16,53.08,40636,223952,,,none in range
+A3,MergeSort,QuickFirstPivot,pool-8000,0.026946,0.039540,1.47,1.58,141772,67992,,,none in range
+B1,DijkstraHeap,BellmanFord,syn-16000,0.088413,0.147147,1.66,4.57,936208,575364,157,157,between 500 and 1000
+B1,DijkstraHeap,BFSFewestRoads,syn-16000,0.088413,0.016639,0.19,0.89,936208,394120,157,189,none in range
+B2,DijkstraHeap,BellmanFord,39-49:target_0,0.001070,0.001020,0.95,2.23,19004,14884,172,172,between 1691 and 549
+B2,DijkstraHeap,BFSFewestRoads,39-49:target_0,0.001070,0.000250,0.23,1.04,19004,15064,172,181,between 839 and 1691
+C1,WeightedDP,EarliestFinish,pool-16000,0.086633,0.066758,0.77,0.07,946708,655680,41083,1027,none in range
+C1,WeightedDP,GreedyValue,pool-16000,0.086633,0.134847,1.56,2.76,946708,655680,41083,18648,between 8000 and 16000
+C2,WeightedDP,ExhaustiveWindows,pool-68,0.000188,37.041485,196819.79,452882.36,3448,,572,572,none in range
+D1,BucketQueue,BinaryHeap,pool-16000,0.022316,0.161607,7.24,17.55,1675336,1665760,16000,16000,none in range
+D1,BucketQueue,UnsortedScan,pool-16000,0.022316,8.103633,363.12,1261.17,1675336,1665512,16000,16000,none in range
+E1,KMP,NaiveSearch,pool-320000,0.030641,0.067594,2.21,2.05,1148,980,0,0,none in range
+E2,KMP,NaiveSearch,39-49:m=40,0.008610,0.157766,18.32,19.29,1372,980,0,0,none in range
+E3,WagnerFischer,PositionalEdit,39-41:1600,0.376117,0.000117,0.00,0.00,88347312,147720,337,1469,none in range
+E4,Huffman,FixedCode,pool-320000,0.020050,0.002679,0.13,314.65,11044,3886,1458018,1920000,none in range
+F1,KruskalDSU,PrimHeap,syn-16000,0.048624,0.194986,4.01,6.74,7272888,7420588,465102,465102,none in range
+G1,ChainDP,LargestDimFirst,pool-400,1.269430,0.000951,0.00,0.00,5795256,53508,2233056,27484275,none in range
+G2,DrumDP,BestPerUnit,pool-2000,0.138492,0.005340,0.04,0.00,105076,108792,2000,2000,none in range
+I1,ClosestDC,AllPairs,pool-3000,0.014383,0.605671,42.11,166611.11,358912,1140,1,1,none in range
+I2,Karatsuba,Schoolbook,serials-12800,0.286005,2.115416,7.40,9.50,1195116,618157,,,none in range
+X1,DrumDP,BestPerUnit,syn-2000,0.136093,0.003803,0.03,0.00,124308,112840,7449,7449,none in range
+X2,CoverFPT,BruteForceCover,syn-24:k=13,0.000102,3.461082,33832.67,2313901.22,16760,11168,,,none in range

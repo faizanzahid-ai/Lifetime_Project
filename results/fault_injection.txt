@@ -1,0 +1,64 @@
+unmodified source: suite passes
+ 1  caught  boundary   modules/a_inventory.py   knapsack loop runs upwards: a crate may be used twice
+            first failing test: tests/test_integration.py::test_claims[39-00]
+ 2  caught  boundary   modules/a_inventory.py   knapsack ignores the last kilogram of capacity
+            first failing test: tests/test_integration.py::test_claims[39-00]
+ 3  caught  validation modules/a_inventory.py   knapsack accepts weight 0 and negative weights
+            first failing test: tests/test_unit.py::test_knapsack_malformed[knapsack_dp-cs0-5]
+ 4  caught  tie rule   ordering.py              ratio ties broken by larger crate_id
+            first failing test: tests/test_unit.py::test_ratio_order_is_exact_and_breaks_ties_by_id
+ 5  caught  boundary   modules/c_windows.py     touching windows treated as incompatible (value)
+            first failing test: tests/test_integration.py::test_claims[39-00]
+ 6  caught  boundary   modules/c_windows.py     touching windows treated as incompatible (count)
+            first failing test: tests/test_integration.py::test_claims[39-00]
+ 7  caught  tie rule   ordering.py              equal finish times not broken by window_id
+            first failing test: tests/test_unit.py::test_earliest_finish_tie_is_by_id
+ 8  caught  logic      modules/b_routes.py      route cost uses the penalty of the wrong end
+            first failing test: tests/test_integration.py::test_campaign_invariants[39-00]
+ 9  caught  tie rule   modules/b_routes.py      neighbours visited in descending id
+            first failing test: tests/test_unit.py::test_bfs_visits_neighbours_in_ascending_id
+10  caught  validation modules/b_routes.py      negative penalties accepted
+            first failing test: tests/test_unit.py::test_route_malformed[<lambda>3]
+11  caught  tie rule   modules/d_queue.py       equal priority released last-in first-out (heap)
+            first failing test: tests/test_integration.py::test_campaign_invariants[39-00]
+12  caught  boundary   modules/d_queue.py       alarms of the current tick not yet visible
+            first failing test: tests/test_integration.py::test_campaign_invariants[39-00]
+13  caught  logic      modules/e_radio.py       KMP restarts from zero after a hit: overlaps lost
+            first failing test: tests/test_integration.py::test_pattern_counts_and_edit_bounds
+14  caught  boundary   modules/e_radio.py       naive search misses the last start position
+            first failing test: tests/test_unit.py::test_search_examples[AAAA-AA-want0]
+15  caught  logic      modules/e_radio.py       Huffman merges the heaviest pair (code stays prefix-free but is not minimal)
+            first failing test: tests/test_unit.py::test_huffman_examples[ABRACADABRA]
+16  caught  logic      modules/f_cable.py       Kruskal keeps roads that close a cycle
+            first failing test: tests/test_integration.py::test_campaign_invariants[39-00]
+17  caught  logic      modules/f_cable.py       cable planner ignores closed roads
+            first failing test: tests/test_integration.py::test_campaign_invariants[39-00]
+18  caught  boundary   modules/g_chains.py      chain DP never tries the last split
+            first failing test: tests/test_unit.py::test_chain_textbook
+19  caught  boundary   modules/g_chains.py      drum DP never sells the whole drum
+            first failing test: tests/test_integration.py::test_claims[39-04]
+20  caught  logic      modules/h_hard.py        CDCL drops the asserting literal's sign
+            first failing test: tests/test_integration.py::test_planted_objects_are_met_on_every_case
+21  caught  boundary   modules/h_hard.py        subset-sum table refuses the target itself
+            first failing test: tests/test_integration.py::test_planted_objects_are_met_on_every_case
+22  caught  logic      modules/h_hard.py        cover search never takes the neighbours branch
+            first failing test: tests/test_unit.py::test_cover_without_the_largest_degree_node
+23  caught  boundary   modules/i_sites.py       closest-pair strip too narrow
+            first failing test: tests/test_integration.py::test_campaign_invariants[39-00]
+24  caught  logic      modules/i_sites.py       Karatsuba forgets one subtraction
+            first failing test: tests/test_unit.py::test_product_random[0]
+25  caught  validation validation.py            case validator no longer checks connectivity
+            first failing test: tests/test_integration.py::test_iteration1_broken_workbooks[broken_39-00_04_disconnected.xlsx]
+26  caught  validation validation.py            case validator accepts overlapping waves
+            first failing test: tests/test_integration.py::test_bad_case_is_rejected[<lambda>10]
+27  caught  validation loader.py                loader no longer checks consecutive ids
+            first failing test: tests/test_integration.py::test_malformed_csv[crates-\n39-00,1,-\n39-00,2,]
+28  caught  calendar   campaign.py              storm rounds minutes down
+            first failing test: tests/test_integration.py::test_calendar_changes
+29  caught  calendar   campaign.py              penalty 2 is not doubled on day 4
+            first failing test: tests/test_integration.py::test_calendar_changes
+30  caught  calendar   campaign.py              truck is loaded on evacuation day
+            first failing test: tests/test_integration.py::test_day_seven_never_loads_and_skipped_trips_are_explicit
+31  caught  calendar   campaign.py              wave index shifted by one
+            first failing test: tests/test_integration.py::test_calendar_changes
+faults caught: 31/31

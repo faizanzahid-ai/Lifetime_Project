@@ -1,0 +1,100 @@
+=== Campaign on case 39-40 (tier L) ===
+
+DAY 1  Normal
+  input     changes: none | closed: none | destination 368
+  map       816 of 816 locations reachable
+  B route   cost 4183 over 268 roads: 0 300 38 48 132 754 689 279 ... (269 in all)
+            fewest-roads baseline: cost 4204 over 265 roads (+0.5%)
+  A load    value 19486, weight 1698/1698, crates 1 2 4 5 6 8 10 11 ... (290 in all)
+            greedy baseline: value 19486 (+0.0%)
+  C windows 883 open: best value 2031 with 50 windows; most windows 59; highest-value-first baseline 869 (-57.2%)
+  D alarms  2272 released by tick 2271, first 3 4 2 6 7; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.6)
+  E radio   phrase of length 2: 50 hits, 22836 comparisons (naive 22885)
+  F cable   cost 17814 on 815 roads, 4131 operations (Prim 7558)
+  checks    13 constraints checked, all hold
+
+DAY 2  Storm
+  input     changes: minutes x 1.5, rounded up; category 3 crates worth x 2; one extra alarm of priority 9 at tick 0 | closed: wave 0 (33 roads) | destination 430
+  map       17 of 816 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 883 open: best value 1971 with 44 windows; most windows 55; highest-value-first baseline 517 (-73.8%)
+  D alarms  2273 released by tick 2272, first 2273 3 4 2 6; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.4)
+  E radio   phrase of length 4: 3 hits, 23230 comparisons (naive 23293)
+  F cable   cost 385 on 16 roads, 75 operations (Prim 98)
+  checks    11 constraints checked, all hold
+
+DAY 3  Food shortage
+  input     changes: category 0 crates worth x 2 | closed: wave 1 (17 roads) | destination 117
+  map       89 of 816 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 883 open: best value 2004 with 46 windows; most windows 58; highest-value-first baseline 969 (-51.6%)
+  D alarms  2272 released by tick 2271, first 3 4 2 6 7; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.6)
+  E radio   phrase of length 8: 1 hits, 23802 comparisons (naive 25027)
+  F cable   cost 2051 on 88 roads, 417 operations (Prim 700)
+  checks    11 constraints checked, all hold
+
+DAY 4  Dangerous area
+  input     changes: penalties of 2 or more doubled | closed: wave 2 (6 roads) | destination 368
+  map       310 of 816 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 883 open: best value 2104 with 47 windows; most windows 53; highest-value-first baseline 577 (-72.6%)
+  D alarms  2272 released by tick 2271, first 3 4 2 6 7; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.6)
+  E radio   phrase of length 12: 1 hits, 23159 comparisons (naive 24851)
+  F cable   cost 6818 on 309 roads, 1554 operations (Prim 2884)
+  checks    11 constraints checked, all hold
+
+DAY 5  Medical emergency
+  input     changes: category 2 crates worth x 3; one extra alarm of priority 10 at tick 0 | closed: wave 3 (19 roads) | destination 430
+  map       28 of 816 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 884 open: best value 2064 with 48 windows; most windows 58; highest-value-first baseline 554 (-73.2%)
+  D alarms  2273 released by tick 2272, first 2273 3 4 2 6; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.4)
+  E radio   phrase of length 20: 1 hits, 22880 comparisons (naive 23036)
+  F cable   cost 606 on 27 roads, 127 operations (Prim 152)
+  checks    11 constraints checked, all hold
+
+DAY 6  Flood
+  input     changes: none | closed: all waves (75 roads) | destination 117
+  map       16 of 816 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 883 open: best value 2031 with 50 windows; most windows 59; highest-value-first baseline 869 (-57.2%)
+  D alarms  2272 released by tick 2271, first 3 4 2 6 7; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.6)
+  E radio   phrase of length 40: 0 hits, 22217 comparisons (naive 22178)
+  F cable   cost 352 on 15 roads, 70 operations (Prim 78)
+  checks    11 constraints checked, all hold
+
+DAY 7  Evacuation
+  input     changes: none | closed: all waves (75 roads) | destination 368
+  map       16 of 816 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 883 open: best value 1971 with 44 windows; most windows 55; highest-value-first baseline 517 (-73.8%)
+  D alarms  2272 released by tick 2271, first 3 4 2 6 7; mean wait of priority 9-10: 0.1 ticks (first-come baseline 408.6)
+  E radio   phrase of length 2: 50 hits, 22836 comparisons (naive 22885)
+  F cable   cost 352 on 15 roads, 70 operations (Prim 78)
+  checks    11 constraints checked, all hold
+
+PLANNING BRIEF (same on every day)
+  E  edits between the two reports: OK 18 | position by position: 160
+  E  bits to transmit the log: OK 104718 | fixed-length code: 133182
+  G  scalar multiplications of the pipeline: OK 830468 | largest dimension first: 9474473
+  G  drum price: OK 817 | best price per unit first: 817
+  H  safety rules (40 switches, 110 rules) satisfiable: OK True
+  H  rations summing to 16944: OK 16944
+  H  tour length (2-opt, not proved optimal): OK 6448 | nearest neighbour: 8610
+  H  sensor cover with at most 22 of 200 nodes: OK 22 | matching rule: 44
+  I  closest sites, squared distance: OK 1 | all pairs: 1
+  I  checksum product of 2552 x 2552 digits: OK 5898585025...9305062725 | long multiplication: same product
+
+SUMMARY                       engine     baseline
+  trips made                         1     skipped days: [2, 3, 4, 5, 6, 7]
+  total route cost                4183         4204
+  total load value               19486        19486
+  total window value             14176         4872
+  priority-weighted wait      11922612     32860891
+  constraint checks                 79     broken: 0

@@ -1,0 +1,14 @@
+Group Number: 39
+
+Member 1:
+Name: Ch Faizan Zahid
+Roll Number: 22I-0533
+Section: B
+GitHub: https://github.com/faizanzahid-ai
+
+Member 2:
+Name: Mohid Abbas
+Roll Number: 22I-0074
+Section: B
+GitHub: https://github.com/Mohid-Abbas
+

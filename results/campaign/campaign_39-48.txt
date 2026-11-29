@@ -1,0 +1,107 @@
+=== Campaign on case 39-48 (tier X) ===
+
+DAY 1  Normal
+  input     changes: none | closed: none | destination 1122
+  map       1691 of 1691 locations reachable
+  B route   cost 8 over 3 roads: 0 330 145 1122
+            fewest-roads baseline: cost 118 over 2 roads (+1375.0%)
+  A load    value 21733, weight 2438/2438, crates 2 3 4 5 6 7 8 9 ... (336 in all)
+            greedy baseline: value 21729 (-0.0%)
+  C windows 1053 open: best value 2277 with 52 windows; most windows 62; highest-value-first baseline 503 (-77.9%)
+  D alarms  2991 released by tick 2990, first 2 4 1 3 5; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.7)
+  E radio   phrase of length 2: 436 hits, 42414 comparisons (naive 42849)
+  F cable   cost 31663 on 1690 roads, 10082 operations (Prim 32155)
+  checks    13 constraints checked, all hold
+
+DAY 2  Storm
+  input     changes: minutes x 1.5, rounded up; category 3 crates worth x 2; one extra alarm of priority 9 at tick 0 | closed: wave 0 (72 roads) | destination 1315
+  map       404 of 1691 locations reachable
+  B route   cost 1451 over 71 roads: 0 1007 1488 661 1568 77 161 594 ... (72 in all)
+            fewest-roads baseline: cost 1479 over 69 roads (+1.9%)
+  A load    value 27029, weight 2438/2438, crates 1 2 3 4 6 7 8 9 ... (334 in all)
+            greedy baseline: value 27020 (-0.0%)
+  C windows 1053 open: best value 2271 with 50 windows; most windows 63; highest-value-first baseline 425 (-81.3%)
+  D alarms  2992 released by tick 2991, first 2 2992 4 1 3; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.6)
+  E radio   phrase of length 4: 420 hits, 38574 comparisons (naive 39833)
+  F cable   cost 7755 on 403 roads, 2368 operations (Prim 6475)
+  checks    13 constraints checked, all hold
+
+DAY 3  Food shortage
+  input     changes: category 0 crates worth x 2 | closed: wave 1 (84 roads) | destination 93
+  map       5 of 1691 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 1053 open: best value 2329 with 52 windows; most windows 62; highest-value-first baseline 817 (-64.9%)
+  D alarms  2991 released by tick 2990, first 2 4 1 3 5; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.7)
+  E radio   phrase of length 8: 2 hits, 38410 comparisons (naive 38492)
+  F cable   cost 117 on 4 roads, 18 operations (Prim 23)
+  checks    11 constraints checked, all hold
+
+DAY 4  Dangerous area
+  input     changes: penalties of 2 or more doubled | closed: wave 2 (34 roads) | destination 1122
+  map       54 of 1691 locations reachable
+  B route   cost 8 over 3 roads: 0 330 145 1122
+            fewest-roads baseline: cost 124 over 2 roads (+1450.0%)
+  A load    value 21733, weight 2438/2438, crates 2 3 4 5 6 7 8 9 ... (336 in all)
+            greedy baseline: value 21729 (-0.0%)
+  C windows 1052 open: best value 2329 with 49 windows; most windows 61; highest-value-first baseline 463 (-80.1%)
+  D alarms  2991 released by tick 2990, first 2 4 1 3 5; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.7)
+  E radio   phrase of length 12: 0 hits, 38048 comparisons (naive 38042)
+  F cable   cost 1057 on 53 roads, 306 operations (Prim 666)
+  checks    13 constraints checked, all hold
+
+DAY 5  Medical emergency
+  input     changes: category 2 crates worth x 3; one extra alarm of priority 10 at tick 0 | closed: wave 0 (72 roads) | destination 1315
+  map       404 of 1691 locations reachable
+  B route   cost 1023 over 71 roads: 0 1007 1488 661 1568 77 161 594 ... (72 in all)
+            fewest-roads baseline: cost 1043 over 69 roads (+2.0%)
+  A load    value 37097, weight 2438/2438, crates 2 3 4 5 6 7 8 9 ... (336 in all)
+            greedy baseline: value 37093 (-0.0%)
+  C windows 1053 open: best value 2265 with 50 windows; most windows 59; highest-value-first baseline 655 (-71.1%)
+  D alarms  2992 released by tick 2991, first 2992 2 4 1 3; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.6)
+  E radio   phrase of length 20: 1 hits, 38948 comparisons (naive 40327)
+  F cable   cost 7755 on 403 roads, 2368 operations (Prim 6475)
+  checks    13 constraints checked, all hold
+
+DAY 6  Flood
+  input     changes: none | closed: all waves (190 roads) | destination 93
+  map       5 of 1691 locations reachable
+  B route   NO ROUTE: destination unreachable, trip skipped
+  A load    none (trip skipped)
+  C windows 1053 open: best value 2277 with 52 windows; most windows 62; highest-value-first baseline 503 (-77.9%)
+  D alarms  2991 released by tick 2990, first 2 4 1 3 5; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.7)
+  E radio   phrase of length 40: 0 hits, 37356 comparisons (naive 37318)
+  F cable   cost 117 on 4 roads, 18 operations (Prim 23)
+  checks    11 constraints checked, all hold
+
+DAY 7  Evacuation
+  input     changes: none | closed: all waves (190 roads) | destination 1122
+  map       5 of 1691 locations reachable
+  B route   cost 8 over 3 roads: 0 330 145 1122
+            fewest-roads baseline: cost 118 over 2 roads (+1375.0%)
+  A load    none (evacuation day)
+  C windows 1053 open: best value 2271 with 50 windows; most windows 63; highest-value-first baseline 425 (-81.3%)
+  D alarms  2991 released by tick 2990, first 2 4 1 3 5; mean wait of priority 9-10: 0.2 ticks (first-come baseline 502.7)
+  E radio   phrase of length 2: 436 hits, 42414 comparisons (naive 42849)
+  F cable   cost 117 on 4 roads, 18 operations (Prim 23)
+  checks    11 constraints checked, all hold
+
+PLANNING BRIEF (same on every day)
+  E  edits between the two reports: OK 64 | position by position: 285
+  E  bits to transmit the log: OK 172535 | fixed-length code: 223686
+  G  scalar multiplications of the pipeline: OK 985736 | largest dimension first: 15012965
+  G  drum price: OK 1744 | best price per unit first: 1744
+  H  safety rules (22 switches, 72 rules) satisfiable: OK True
+  H  rations summing to 9020: OK 9020
+  H  tour length (2-opt, not proved optimal): OK 14688 | nearest neighbour: 17392
+  H  sensor cover with at most 44 of 135 nodes: OK 42 | matching rule: 78
+  I  closest sites, squared distance: OK 5 | all pairs: 5
+  I  checksum product of 2648 x 2648 digits: OK 7525281851...3307278038 | long multiplication: same product
+
+SUMMARY                       engine     baseline
+  trips made                         5     skipped days: [3, 6]
+  total route cost                2498         2882
+  total load value              107592       107571
+  total window value             16019         3791
+  priority-weighted wait      19069174     53941524
+  constraint checks                 85     broken: 0

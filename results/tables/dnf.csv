@@ -1,0 +1,7 @@
+experiment,algorithm,largest_finished,its_time_s,dnf_instance,predicted_time
+C2,ExhaustiveWindows,pool-68,37.041484800,pool-96,2.51e+04 s
+H1,BruteForceSAT,syn-28@4.2,33.162885000,syn-36@4.2,7.06e+03 s
+H3,BruteForceSubsets,nosol-26,14.319890700,nosol-32,918 s
+H4,BruteForceTour,39-40[:12],43.524840300,39-40[:14],2.26e+03 s
+H6,BruteForceCover,39-44[:28]:k=4,0.013040100,39-44[:40]:k=9,too few finished sizes to extrapolate
+X2,BruteForceCover,syn-24:k=13,3.461082400,syn-34:k=17,3.59e+03 s

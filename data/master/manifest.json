@@ -1,0 +1,27 @@
+{
+ "version": "group39-local-1",
+ "source": "cases.xlsx",
+ "source_sha256": "8ebb4d65bbe4084b6a47401ab45905311809b5306bc18f01d63d2858e9eed377",
+ "files": {
+  "cases.csv": "cdb8c31719ddc1e4d757e5b254926842e19d7b62ef3470c65163b9625b4462b5",
+  "crates.csv": "d52423f4127c788b40381b83290c7ea82d9b5a740c5880e0cf4cdccbab8e4a4a",
+  "locations.csv": "b68935d4f14d28682e366fca1b8561b99382da08d461b1dfd5f4f152cc950a7d",
+  "roads.csv": "6399a3c7e8b02bf432bfde2162a8ecf040aa7d94df0614fb5e3ca9f00f44bd4f",
+  "waves.csv": "8d79419167b48300287c9cca2e430710cb0739202e98f28478739c5127431db5",
+  "radio_log.csv": "fcaf0bcb0ca65fa6362e1a853b65af3635294f56b68bb12fdeb1e983884572d5",
+  "radio_patterns.csv": "8a866430d46cd6eb4d5d8bfb74f744406cfc6a51638aa48af38653683c4047ea",
+  "radio_reports.csv": "71c4e52242b581d76c070db42a9ffe5ab8f96ace3cd783a251243e7595f65278",
+  "windows.csv": "b3e235ce504cffffa4a6f1fb8bd2898ae0faacf994e5033d03eb671f5bb815d5",
+  "incidents.csv": "ac173cc51ecce7f215e92db5846baaa7f4aaf5412aca7c9637f020b65e8deecd",
+  "sites.csv": "801791eabdc683389521e91fc7b26e8cc1dafeac1c9ad9813c277a2a6fd19995",
+  "tour.csv": "807f93d556273a5c4d3b10fc8202bd737d3cb210025e991b27d5706f17f77081",
+  "pipeline_dims.csv": "1ea5c50b1bc9840a75cfac1d57b1c750526bb67004345596daa67f5a9ec56eba",
+  "drum_prices.csv": "6ffe9c2169dadfc964bfbcdf72ea14884f71c79f8e26d1a1482e0ddf9a7064ab",
+  "sensor_edges.csv": "6b4ae948d2bace0fad612c52b63d1409d4bdd0525ce8fa279f23bd6384fbd5ad",
+  "sensor_cover.csv": "082b4b48c17be2e46a213c19aff2536baf9af7bf04eac0c6c097b451ae90adca",
+  "safety_rules.csv": "cf3a68262c936ba059dccd7d1c203825a157a8cd45ddb235cb221878b51a8317",
+  "safety_planted.csv": "0eb26131fe040bae1bdd6d66ba7ca0b0cafe82e6c411c5bf51f4baeed3dc07cb",
+  "rations.csv": "d1a184f27bbbe581e0b5d96438d94a333d35de473e33388b7112aacb3c306f39",
+  "claims.csv": "c3ddf6ffd48a69079cc588381482cd42fb9dd0772fd3bf90841f289ff4c99099"
+ }
+}
